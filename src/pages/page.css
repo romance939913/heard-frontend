@@ -1,0 +1,28 @@
+.page, .splash {
+  max-width: 640px;
+  margin: 3rem auto;
+  padding: 2rem;
+  text-align: center;
+  border-radius: 8px;
+}
+.form {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+.form label {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+.btn {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background: #646cff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.splash-links { display: flex; gap: 1rem; justify-content: center; margin-top: 1rem }
